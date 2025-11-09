@@ -1,0 +1,26 @@
+#BlueJ class context
+comment0.target=PanelListadoSocio
+comment1.params=p_controlador
+comment1.target=PanelListadoSocio(controlador.GestionBiblioteca)
+comment10.params=
+comment10.target=void\ eliminarSocioSeleccionado()
+comment11.params=
+comment11.target=void\ refrescarTabla()
+comment2.params=p_controlador
+comment2.target=void\ setControlador(controlador.GestionBiblioteca)
+comment3.params=
+comment3.target=void\ setVistaListadoSocio()
+comment4.params=
+comment4.target=javax.swing.JPanel\ crearPanelFiltro()
+comment5.params=
+comment5.target=PanelRedondeado\ crearTarjetaTabla()
+comment6.params=row\ column
+comment6.target=boolean\ isCellEditable(int,\ int)
+comment7.params=
+comment7.target=javax.swing.JPanel\ crearPanelBotones()
+comment8.params=
+comment8.target=void\ configurarEventos()
+comment9.params=tipo
+comment9.target=void\ cargarDatosTabla(java.lang.String)
+comment9.text=\n\ Carga\ los\ datos\ en\ la\ tabla,\ filtrando\ por\ tipo\ de\ socio.\n
+numComments=12

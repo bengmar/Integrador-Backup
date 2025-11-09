@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=PanelInformes
+comment1.params=
+comment1.target=PanelInformes()
+comment2.params=
+comment2.target=void\ setVistaInformes()
+comment3.params=
+comment3.target=javax.swing.JPanel\ crearPanelControles()
+comment4.params=
+comment4.target=void\ ejecutarInforme()
+numComments=5

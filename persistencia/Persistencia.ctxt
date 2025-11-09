@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=Persistencia
+comment1.params=p_biblioteca
+comment1.target=void\ guardar(biblioteca.Biblioteca)
+comment1.text=\n\ Guarda\ el\ objeto\ Biblioteca\ en\ un\ archivo\ binario.\n
+comment2.params=
+comment2.target=biblioteca.Biblioteca\ cargar()
+comment2.text=\n\ Carga\ el\ objeto\ Biblioteca\ desde\ un\ archivo\ binario.\n
+numComments=3
